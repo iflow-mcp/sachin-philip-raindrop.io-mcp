@@ -185,5 +185,9 @@ async def search_bookmarks(query: str, collection_id: int = 0, count: int = 10, 
     return result_msg + ":\n\n" + "\n---\n".join(bookmarks)
 
 
-if __name__ == "__main__":
+def main():
+    """Main entry point for the MCP server."""
     mcp.run(transport='stdio')
+
+if __name__ == "__main__":
+    main()

@@ -1,0 +1,2 @@
+[console_scripts]
+raindrop-mcp = raindrop:main
